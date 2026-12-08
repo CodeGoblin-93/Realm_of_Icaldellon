@@ -1,0 +1,9 @@
+Bianaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.slnx
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
